@@ -1,0 +1,2 @@
+- [Cortex](https://github.com/cortexlabs/cortex)
+- [SageMaker Hosting](https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-hosting.html)
