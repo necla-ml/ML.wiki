@@ -116,4 +116,7 @@ Optimizations:
 
 ## References
 
+- [MMF](https://github.com/facebookresearch/mmf)
+- [VISSL](https://github.com/facebookresearch/vissl)
 - [NNI](https://github.com/microsoft/nni)
+- [JAX](https://github.com/google/jax)
